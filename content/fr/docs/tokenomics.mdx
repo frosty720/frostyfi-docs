@@ -21,6 +21,7 @@ import { Callout } from 'nextra/components'
 | Liquidité de lancement | Placée dans le pool au lancement. Personne, nous compris, ne peut la retirer. |
 | Maximum par portefeuille | 2.5% de l'offre par portefeuille (le pool est exempté) |
 | Prévente, VC ou allocation à l'équipe | Aucune |
+| Achat du créateur | Dans la transaction de lancement, le fondateur achète environ 1.8% de l'offre avec 53.37 USDC, au prix de départ. Bloqué pendant 90 jours |
 
 ## La taxe de trading
 
@@ -28,27 +29,26 @@ Chaque transaction paie une petite taxe, et sa destination est fixée dans le co
 
 | | Achat | Vente |
 |---|---|---|
-| Taxe | 1% | 3% |
-| Part de la plateforme BaseStonk | 0.5% | 1% |
-| Part de FROSTY | 0.5% | 2% |
+| Taxe | 1% | 1% |
+| Part de la plateforme BaseStonk | 0.5% | 0.5% |
+| Part de FROSTY | 0.5% | 0.5% |
 
-La part de FROSTY est répartie en quatre parts égales :
+La part de FROSTY est répartie en trois parts :
 
 | Destination | Part | D'un achat | D'une vente | Ce qu'elle fait |
 |---|---|---|---|---|
-| **Détenteurs** | 25% | 0.125% | 0.5% | Versée aux détenteurs de FROSTY en USDC |
-| **Auto-liquidité** | 25% | 0.125% | 0.5% | Ajoutée au pool ; elle l'approfondit et ne peut pas être retirée |
-| **Trésorerie** | 25% | 0.125% | 0.5% | La Safe de trésorerie de FrostyLabs (`0x47b7…fF0A`), un multisig 2-sur-3 |
-| **Équipe** | 25% | 0.125% | 0.5% | Le portefeuille du fondateur : une part d'équipe divulguée |
+| **Détenteurs** | 50% | 0.25% | 0.25% | Versée aux détenteurs de FROSTY en USDC |
+| **Auto-liquidité** | 25% | 0.125% | 0.125% | Ajoutée au pool ; elle l'approfondit et ne peut pas être retirée |
+| **Équipe** | 25% | 0.125% | 0.125% | Le portefeuille du fondateur : une part d'équipe divulguée |
 
-Pour un achat de $100 suivi d'une vente de $100, le trader paie $4.00 de taxe. BaseStonk garde $1.50 ; les détenteurs, la liquidité, la trésorerie et l'équipe reçoivent chacun $0.625.
+Pour un achat de $100 suivi d'une vente de $100, le trader paie $2.00 de taxe. BaseStonk garde $1.00 ; les détenteurs reçoivent $0.50, la liquidité et l'équipe $0.25 chacune.
 
 Dans les premières minutes après le lancement, les achats paient un péage anti-sniper qui démarre haut et redescend jusqu'au 1% normal. Les ventes ne le paient jamais, et le péage passe par la même répartition.
 
 ## À quoi sert FROSTY
 
 ### Récompenses des détenteurs, en USDC
-Un quart de la part de taxe de FROSTY est versé aux détenteurs en USDC, automatiquement, selon les règles de BaseStonk. Vous n'avez rien à staker ni à verrouiller.
+La moitié de la part de taxe de FROSTY est versée aux détenteurs en USDC, automatiquement, selon les règles de BaseStonk. Vous n'avez rien à staker ni à verrouiller.
 
 ### Payer l'analyse en FROSTY (après le lancement)
 FrostyFi Hedge Funds rédige un rapport d'analyse sur n'importe quelle action, ETF ou paire crypto pour 0.14 USDC. Après le lancement de FROSTY, le même rapport coûtera l'équivalent de 0.10 USD si vous payez en FROSTY.
@@ -57,7 +57,7 @@ FrostyFi Hedge Funds rédige un rapport d'analyse sur n'importe quelle action, E
 FrostyFi Hedge Funds peut facturer aux fonds de petits frais de protocole annuels (plafonnés à 1% dans le contrat ; ils sont à 0% aujourd'hui). Une fois activés, le gérant d'un fonds pourra les payer en FROSTY à **moitié prix**, et ce FROSTY est brûlé. Les frais seront annoncés avant leur entrée en vigueur.
 
 ### Rachats par la trésorerie
-La trésorerie perçoit des revenus de FrostyFi Hedge Funds (des frais de 0.05% sur les swaps spot des fonds, une part des frais des vaults de rendement, des remises de parrainage sur les perps), des abonnements FrostyFi Agents et des paiements x402, ainsi que de sa part de la taxe FROSTY. Une partie de ces revenus achète du FROSTY dans le pool, et ce FROSTY est brûlé.
+La trésorerie perçoit des revenus de FrostyFi Hedge Funds (des frais de 0.05% sur les swaps spot des fonds, une part des frais des vaults de rendement, des remises de parrainage sur les perps), ainsi que des abonnements FrostyFi Agents et des paiements x402. Une partie de ces revenus achète du FROSTY dans le pool, et ce FROSTY est brûlé.
 
 ## Ce que FROSTY n'est pas
 

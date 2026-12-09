@@ -21,6 +21,7 @@ import { Callout } from 'nextra/components'
 | Launch liquidity | Goes into the pool at launch. Nobody, including us, can pull it. |
 | Max wallet | 2.5% of supply per wallet (the pool is exempt) |
 | Presale, VC or team allocation | None |
+| Creator buy | In the launch transaction the founder buys about 1.8% of supply with 53.37 USDC, at the starting price. Locked for 90 days |
 
 ## The trading tax
 
@@ -28,27 +29,26 @@ Every trade pays a small tax, and where it goes is set in the pool's contract at
 
 | | Buy | Sell |
 |---|---|---|
-| Tax | 1% | 3% |
-| BaseStonk's platform cut | 0.5% | 1% |
-| FROSTY's share | 0.5% | 2% |
+| Tax | 1% | 1% |
+| BaseStonk's platform cut | 0.5% | 0.5% |
+| FROSTY's share | 0.5% | 0.5% |
 
-FROSTY's share is split four equal ways:
+FROSTY's share is split three ways:
 
 | Destination | Share | Of a buy | Of a sell | What it does |
 |---|---|---|---|---|
-| **Holders** | 25% | 0.125% | 0.5% | Paid to FROSTY holders in USDC |
-| **Auto-liquidity** | 25% | 0.125% | 0.5% | Added to the pool; deepens it and can't be withdrawn |
-| **Treasury** | 25% | 0.125% | 0.5% | The FrostyLabs Treasury Safe (`0x47b7…fF0A`), a 2-of-3 multisig |
-| **Team** | 25% | 0.125% | 0.5% | The founder's wallet: a disclosed team share |
+| **Holders** | 50% | 0.25% | 0.25% | Paid to FROSTY holders in USDC |
+| **Auto-liquidity** | 25% | 0.125% | 0.125% | Added to the pool; deepens it and can't be withdrawn |
+| **Team** | 25% | 0.125% | 0.125% | The founder's wallet: a disclosed team share |
 
-On a $100 buy followed by a $100 sell, the trader pays $4.00 in tax. BaseStonk keeps $1.50; holders, liquidity, the treasury and the team each get $0.625.
+On a $100 buy followed by a $100 sell, the trader pays $2.00 in tax. BaseStonk keeps $1.00; holders get $0.50, and liquidity and the team get $0.25 each.
 
 In the first minutes after launch, buys pay an anti-sniper toll that starts high and falls to the normal 1%. Sells never pay it, and the toll goes through the same split.
 
 ## What FROSTY is for
 
 ### Holder rewards, in USDC
-A quarter of FROSTY's tax share is paid to holders in USDC, automatically, under BaseStonk's rules. You don't stake or lock anything.
+Half of FROSTY's tax share is paid to holders in USDC, automatically, under BaseStonk's rules. You don't stake or lock anything.
 
 ### Pay for research in FROSTY (after launch)
 FrostyFi Hedge Funds writes a research report on any stock, ETF or crypto pair for 0.14 USDC. After FROSTY launches, the same report will cost the equivalent of 0.10 USD when you pay in FROSTY.
@@ -57,7 +57,7 @@ FrostyFi Hedge Funds writes a research report on any stock, ETF or crypto pair f
 FrostyFi Hedge Funds can charge funds a small yearly protocol fee (capped at 1% in the contract; it is 0% today). Once it is switched on, a fund's manager can pay it in FROSTY at **half price**, and that FROSTY is burned. The fee will be announced before it starts.
 
 ### Treasury buybacks
-The treasury earns from FrostyFi Hedge Funds (a 0.05% fee on fund spot swaps, a share of yield vault fees, perps referral rebates), from FrostyFi Agents subscriptions and x402 payments, and from its share of the FROSTY tax. Part of that income buys FROSTY from the pool, and the FROSTY is burned.
+The treasury earns from FrostyFi Hedge Funds (a 0.05% fee on fund spot swaps, a share of yield vault fees, perps referral rebates), and from FrostyFi Agents subscriptions and x402 payments. Part of that income buys FROSTY from the pool, and the FROSTY is burned.
 
 ## What FROSTY is not
 

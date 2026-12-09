@@ -21,6 +21,7 @@ import { Callout } from 'nextra/components'
 | Liquidez de lanzamiento | Entra en el pool en el lanzamiento. Nadie, ni siquiera nosotros, puede retirarla. |
 | Máximo por wallet | 2.5% del suministro por wallet (el pool está exento) |
 | Preventa, VC o asignación al equipo | Ninguna |
+| Compra del creador | En la transacción de lanzamiento, el fundador compra cerca del 1.8% del suministro con 53.37 USDC, al precio inicial. Bloqueado durante 90 días |
 
 ## El impuesto de trading
 
@@ -28,27 +29,26 @@ Cada operación paga un pequeño impuesto, y su destino queda fijado en el contr
 
 | | Compra | Venta |
 |---|---|---|
-| Impuesto | 1% | 3% |
-| Parte de la plataforma BaseStonk | 0.5% | 1% |
-| Parte de FROSTY | 0.5% | 2% |
+| Impuesto | 1% | 1% |
+| Parte de la plataforma BaseStonk | 0.5% | 0.5% |
+| Parte de FROSTY | 0.5% | 0.5% |
 
-La parte de FROSTY se reparte en cuatro partes iguales:
+La parte de FROSTY se reparte en tres partes:
 
 | Destino | Porción | De una compra | De una venta | Qué hace |
 |---|---|---|---|---|
-| **Holders** | 25% | 0.125% | 0.5% | Se paga a los holders de FROSTY en USDC |
-| **Auto-liquidez** | 25% | 0.125% | 0.5% | Se añade al pool; lo hace más profundo y no se puede retirar |
-| **Tesorería** | 25% | 0.125% | 0.5% | La Safe de tesorería de FrostyLabs (`0x47b7…fF0A`), un multisig de 2 de 3 |
-| **Equipo** | 25% | 0.125% | 0.5% | La wallet del fundador: una porción del equipo divulgada |
+| **Holders** | 50% | 0.25% | 0.25% | Se paga a los holders de FROSTY en USDC |
+| **Auto-liquidez** | 25% | 0.125% | 0.125% | Se añade al pool; lo hace más profundo y no se puede retirar |
+| **Equipo** | 25% | 0.125% | 0.125% | La wallet del fundador: una porción del equipo divulgada |
 
-En una compra de $100 seguida de una venta de $100, el trader paga $4.00 de impuesto. BaseStonk se queda $1.50; los holders, la liquidez, la tesorería y el equipo reciben $0.625 cada uno.
+En una compra de $100 seguida de una venta de $100, el trader paga $2.00 de impuesto. BaseStonk se queda $1.00; los holders reciben $0.50, y la liquidez y el equipo reciben $0.25 cada uno.
 
 En los primeros minutos tras el lanzamiento, las compras pagan un peaje anti-sniper que empieza alto y baja hasta el 1% normal. Las ventas nunca lo pagan, y el peaje pasa por el mismo reparto.
 
 ## Para qué sirve FROSTY
 
 ### Recompensas para holders, en USDC
-Una cuarta parte de la porción del impuesto de FROSTY se paga a los holders en USDC, automáticamente, bajo las reglas de BaseStonk. No tienes que hacer staking ni bloquear nada.
+La mitad de la porción del impuesto de FROSTY se paga a los holders en USDC, automáticamente, bajo las reglas de BaseStonk. No tienes que hacer staking ni bloquear nada.
 
 ### Paga el análisis en FROSTY (tras el lanzamiento)
 FrostyFi Hedge Funds escribe un informe de análisis sobre cualquier acción, ETF o par cripto por 0.14 USDC. Tras el lanzamiento de FROSTY, el mismo informe costará el equivalente a 0.10 USD si pagas en FROSTY.
@@ -57,7 +57,7 @@ FrostyFi Hedge Funds escribe un informe de análisis sobre cualquier acción, ET
 FrostyFi Hedge Funds puede cobrar a los fondos una pequeña comisión anual del protocolo (con un tope del 1% en el contrato; hoy es del 0%). Cuando se active, el gestor de un fondo podrá pagarla en FROSTY a **mitad de precio**, y ese FROSTY se quema. La comisión se anunciará antes de que empiece.
 
 ### Recompras de la tesorería
-La tesorería obtiene ingresos de FrostyFi Hedge Funds (una comisión del 0.05% en los swaps spot de los fondos, una porción de las comisiones de los vaults de rendimiento, reembolsos por referidos de perps), de las suscripciones de FrostyFi Agents y los pagos x402, y de su porción del impuesto de FROSTY. Parte de esos ingresos compra FROSTY en el pool, y ese FROSTY se quema.
+La tesorería obtiene ingresos de FrostyFi Hedge Funds (una comisión del 0.05% en los swaps spot de los fondos, una porción de las comisiones de los vaults de rendimiento, reembolsos por referidos de perps), y de las suscripciones de FrostyFi Agents y los pagos x402. Parte de esos ingresos compra FROSTY en el pool, y ese FROSTY se quema.
 
 ## Lo que FROSTY no es
 
