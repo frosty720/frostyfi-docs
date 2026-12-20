@@ -60,13 +60,24 @@ FrostyFi pays a **referral cut on subscriptions** you bring in, settled on-chain
 The affiliate program pays **10% across three sticky levels** — **6%** to the direct
 referrer, **2.5%** and **1.5%** to the two levels above — accrued on-chain as a claimable
 balance. Your upline is set once, on a referred user's first payment, and is fixed after.
-**No referrer? That share goes to the treasury instead.** Self-referrals are ignored.
+**No referrer? That share goes to the Burn Safe and buys FROSTY to burn (see below).** Self-referrals are ignored.
+
+## Every subscription buys and burns FROSTY
+
+Part of every subscription and every $5 deploy buys [$FROSTY](/docs/tokenomics), the FrostyLabs
+token on Base, and burns it:
+
+1. Our revenue splitter ([0x5663…dFd6](https://basescan.org/address/0x5663213c20dd4d62E6f69ec240FE2f4e88B4dFd6)) splits each payment on chain.
+2. 37% to 47% of a subscription and 40% to 50% of a deploy goes to the Burn Safe
+   ([0xad75…58cB](https://basescan.org/address/0xad75685B9F297aab468b584bC2E084D7677E58cB)). The high end applies when there is no referrer.
+3. Every Friday, all the USDC in the Burn Safe buys FROSTY from the pool, and all of that
+   FROSTY is burned. None of this money stays with the team.
+
+For example, a $5 Pro subscription with no referrer burns $2.35 of FROSTY.
+
+You never need FROSTY to use FrostyFi: subscriptions are paid in USDC.
 
 ## Enterprise
 
 Need custom limits or features beyond the standard Enterprise tier? Contact
 **hello@frostylabs.ai**.
-
-> **About $FROSTY:** $FROSTY is the FrostyLabs token, live on BaseStonk on Base. It is not
-> required for anything: all subscriptions are USDC. Every week, half of the treasury's USDC
-> fee income buys FROSTY and burns it. See [$FROSTY](/docs/tokenomics).
