@@ -58,13 +58,24 @@ FrostyFi는 여러분이 데려온 구독에 대해 **추천 수수료**를 온�
 제휴 프로그램은 온체인에서 청구 가능한 잔액으로 적립되어 **세 개의 고정 레벨에 걸쳐
 10%**를 지급합니다 — 직접 추천인에게 **6%**, 그 위 두 레벨에 **2.5%**와 **1.5%**.
 여러분의 업라인은 추천받은 사용자의 첫 결제 시 한 번 설정되며 이후에는 고정됩니다.
-**추천인이 없나요? 그 몫은 대신 트레저리로 갑니다.** 자기 추천은 무시됩니다.
+**추천인이 없나요? 그 몫은 Burn Safe로 가서 FROSTY를 사서 소각합니다(아래 참조).** 자기 추천은 무시됩니다.
+
+## 모든 구독은 FROSTY를 사서 소각합니다
+
+모든 구독과 $5 배포 결제의 일부는 Base 위의 FrostyLabs 토큰 [$FROSTY](/docs/tokenomics)를
+사서 소각합니다:
+
+1. 수익 분배 컨트랙트([0x5663…dFd6](https://basescan.org/address/0x5663213c20dd4d62E6f69ec240FE2f4e88B4dFd6))가 각 결제를 온체인에서 나눕니다.
+2. 구독의 37%~47%, 배포의 40%~50%가 Burn Safe([0xad75…58cB](https://basescan.org/address/0xad75685B9F297aab468b584bC2E084D7677E58cB))로 갑니다. 추천인이 없으면
+   높은 쪽이 적용됩니다.
+3. 매주 금요일, Burn Safe의 USDC 전부로 풀에서 FROSTY를 사들이고, 그 FROSTY는 전부
+   소각됩니다. 이 돈은 팀에 전혀 남지 않습니다.
+
+예를 들어 추천인이 없는 $5 Pro 구독은 $2.35어치의 FROSTY를 소각합니다.
+
+FrostyFi를 쓰는 데 FROSTY는 필요 없습니다. 구독은 USDC로 결제합니다.
 
 ## Enterprise
 
 표준 Enterprise 등급을 넘어서는 커스텀 한도나 기능이 필요하신가요?
 **hello@frostylabs.ai**로 문의하세요.
-
-> **$FROSTY에 대하여:** $FROSTY는 FrostyLabs의 토큰으로, Base 위의 BaseStonk에서 출시되었습니다. 어떤 것에도
-> 필요하지 않습니다: 모든 구독은 USDC입니다. 트레저리는 매주 USDC로 받은 수수료 수익의
-> 절반으로 FROSTY를 사서 소각합니다. [$FROSTY](/docs/tokenomics)를 참조하세요.

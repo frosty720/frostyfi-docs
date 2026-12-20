@@ -60,13 +60,24 @@ FrostyFi paga una **porción de referido sobre las suscripciones** que traes, li
 El programa de afiliados paga un **10% a través de tres niveles fijos** — **6%** al referente
 directo, **2.5%** y **1.5%** a los dos niveles superiores — acumulado on-chain como un saldo
 reclamable. Tu upline se establece una vez, en el primer pago de un usuario referido, y queda fijo después.
-**¿Sin referente? Esa porción va a la tesorería en su lugar.** Los autorreferidos se ignoran.
+**¿Sin referente? Esa porción va al Burn Safe y compra FROSTY para quemarlo (ver abajo).** Los autorreferidos se ignoran.
+
+## Cada suscripción compra y quema FROSTY
+
+Una parte de cada suscripción y de cada despliegue de $5 compra [$FROSTY](/docs/tokenomics), el
+token de FrostyLabs en Base, y lo quema:
+
+1. Nuestro divisor de ingresos ([0x5663…dFd6](https://basescan.org/address/0x5663213c20dd4d62E6f69ec240FE2f4e88B4dFd6)) reparte cada pago on-chain.
+2. Entre el 37% y el 47% de cada suscripción y entre el 40% y el 50% de cada despliegue va al
+   Burn Safe ([0xad75…58cB](https://basescan.org/address/0xad75685B9F297aab468b584bC2E084D7677E58cB)). La cifra más alta se aplica cuando no hay referidor.
+3. Cada viernes, todo el USDC del Burn Safe compra FROSTY en el pool, y todo ese FROSTY se quema.
+   Nada de este dinero se queda en el equipo.
+
+Por ejemplo, una suscripción Pro de $5 sin referidor quema $2.35 de FROSTY.
+
+Nunca necesitas FROSTY para usar FrostyFi: las suscripciones se pagan en USDC.
 
 ## Enterprise
 
 ¿Necesitas límites o funcionalidades personalizadas más allá del nivel Enterprise estándar? Contacta con
 **hello@frostylabs.ai**.
-
-> **Sobre $FROSTY:** $FROSTY es el token de FrostyLabs, lanzado en BaseStonk sobre Base. No
-> es necesario para nada: todas las suscripciones son en USDC. Cada semana, la mitad de los ingresos por
-> comisiones en USDC de la tesorería compra FROSTY y lo quema. Consulta [$FROSTY](/docs/tokenomics).

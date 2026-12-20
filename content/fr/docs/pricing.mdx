@@ -65,14 +65,25 @@ on-chain :
 Le programme d'affiliation verse **10 % sur trois niveaux persistants** — **6 %** au parrain
 direct, **2,5 %** et **1,5 %** aux deux niveaux au-dessus — accumulés on-chain sous forme de
 solde réclamable. Votre lignée ascendante est fixée une seule fois, lors du premier paiement
-d'un utilisateur parrainé, et reste figée ensuite. **Pas de parrain ? Cette part va à la
-trésorerie à la place.** Les auto-parrainages sont ignorés.
+d'un utilisateur parrainé, et reste figée ensuite. **Pas de parrain ? Cette part va au
+Burn Safe et achète du FROSTY à brûler (voir plus bas).** Les auto-parrainages sont ignorés.
+
+## Chaque abonnement achète et brûle du FROSTY
+
+Une partie de chaque abonnement et de chaque déploiement à $5 achète du [$FROSTY](/docs/tokenomics),
+le jeton de FrostyLabs sur Base, et le brûle :
+
+1. Notre répartiteur de revenus ([0x5663…dFd6](https://basescan.org/address/0x5663213c20dd4d62E6f69ec240FE2f4e88B4dFd6)) répartit chaque paiement on-chain.
+2. De 37% à 47% de chaque abonnement et de 40% à 50% de chaque déploiement vont au Burn Safe
+   ([0xad75…58cB](https://basescan.org/address/0xad75685B9F297aab468b584bC2E084D7677E58cB)). Le haut de la fourchette s'applique quand il n'y a pas de parrain.
+3. Chaque vendredi, tout l'USDC du Burn Safe achète du FROSTY dans le pool, et tout ce FROSTY est
+   brûlé. Rien de cet argent ne reste à l'équipe.
+
+Par exemple, un abonnement Pro à $5 sans parrain brûle $2.35 de FROSTY.
+
+Vous n'avez jamais besoin de FROSTY pour utiliser FrostyFi : les abonnements se paient en USDC.
 
 ## Enterprise
 
 Besoin de limites ou de fonctionnalités personnalisées au-delà du palier Enterprise standard ?
 Contactez **hello@frostylabs.ai**.
-
-> **À propos de $FROSTY :** $FROSTY est le jeton de FrostyLabs, lancé sur BaseStonk sur Base. Il
-> n'est requis pour rien : tous les abonnements sont en USDC. Chaque semaine, la moitié des revenus de
-> frais en USDC de la trésorerie achète du FROSTY et le brûle. Voir [$FROSTY](/docs/tokenomics).
