@@ -42,8 +42,8 @@ To subscribe:
 3. Approve the USDC spend and confirm.
 4. Your tier flips on-chain immediately, and your usage budget is provisioned.
 
-The `FrostySubscription` contract is deployed on Base (mainnet `0x80f6…3716`,
-chain id 8453) with a Base Sepolia deployment (`0xF23B…31bd`) for testing. The contract
+The `FrostySubscription` contract is deployed on Base (mainnet `0x60A9…C215`,
+chain id 8453) with a Base Sepolia deployment (`0x3865…49c4`) for testing. The contract
 replaced FrostyFi's earlier NFT/Unlock-based subscriptions.
 
 ## Affiliate / referral program
@@ -54,7 +54,7 @@ FrostyFi pays a **referral cut on subscriptions** you bring in, settled on-chain
   captured in a cookie that survives the sign-in redirect.
 - When someone subscribes through your link, your wallet is passed as the on-chain
   `referrer`, and the contract accrues your share to a claimable **referral balance**.
-- Claim your earnings any time from the **Creator Dashboard → Affiliate Earnings** card
+- Claim your earnings any time from the **Earnings → Affiliate Earnings** card
   (calls `claimAffiliate()` on the splitter).
 
 The affiliate program pays **10% across three sticky levels** — **6%** to the direct
