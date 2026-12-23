@@ -105,6 +105,31 @@ Input ──► (any nodes) ──► Output
 
 > **注意：** 循环 cron 计划能在引擎重启后存续。一次性（延迟）计划和执行中的运行目前保存在内存中，重启后不保证恢复——持久化任务队列已列入路线图。对于时间关键的自动化，请优先使用循环计划。
 
+## Contract Event 节点
+
+**Contract Event** 节点会在合约发出你选择的任一事件时启动工作流：任何合约、任何事件均可，例如转账、兑换、价格更新或铸造。工作流部署后会自动运行。
+
+本视频逐一讲解每项设置，然后在 Base 上搭建三个工作流：FROSTY 买入机器人、基于 Chainlink 的 ETH 价格提醒，以及 USDC 巨鲸监控。
+
+<iframe src="https://www.youtube-nocookie.com/embed/wga34wF3lAQ" title="Contract Event 节点" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerPolicy="strict-origin-when-cross-origin" allowFullScreen style={{ width: '100%', aspectRatio: '16 / 9', border: 0, borderRadius: 12 }} />
+
+**章节**
+
+- [0:00 简介](https://www.youtube.com/watch?v=wga34wF3lAQ&t=0s)
+- [0:19 它是什么](https://www.youtube.com/watch?v=wga34wF3lAQ&t=19s)
+- [0:45 链与 RPC URL](https://www.youtube.com/watch?v=wga34wF3lAQ&t=45s)
+- [1:17 合约](https://www.youtube.com/watch?v=wga34wF3lAQ&t=77s)
+- [1:49 选择事件](https://www.youtube.com/watch?v=wga34wF3lAQ&t=109s)
+- [2:37 过滤器](https://www.youtube.com/watch?v=wga34wF3lAQ&t=157s)
+- [3:41 小数位数](https://www.youtube.com/watch?v=wga34wF3lAQ&t=221s)
+- [4:10 检查与运行](https://www.youtube.com/watch?v=wga34wF3lAQ&t=250s)
+- [4:59 测试运行](https://www.youtube.com/watch?v=wga34wF3lAQ&t=299s)
+- [5:39 部署与状态](https://www.youtube.com/watch?v=wga34wF3lAQ&t=339s)
+- [6:09 用例一：FROSTY 买入机器人](https://www.youtube.com/watch?v=wga34wF3lAQ&t=369s)
+- [7:08 用例二：ETH 价格提醒](https://www.youtube.com/watch?v=wga34wF3lAQ&t=428s)
+- [8:15 用例三：USDC 巨鲸监控](https://www.youtube.com/watch?v=wga34wF3lAQ&t=495s)
+- [9:14 分享](https://www.youtube.com/watch?v=wga34wF3lAQ&t=554s)
+
 ## 运行历史
 
 打开**运行记录**面板（工作流头部的历史图标），可按从新到旧查看一个工作流的每一次运行。每次运行都会标注其启动方式：
